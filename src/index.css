@@ -1,0 +1,44 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.Title {
+  color: #2c3e50;
+  margin: 20px 0;
+}
+
+.MovieList {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.MovieCard {
+  width: 200px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.MovieCard:hover {
+  transform: scale(1.05);
+}
+
+.MovieCard img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.MovieCard h2 {
+  margin: 10px 0;
+  font-size: 1.2em;
+}
+
+.MovieCard p {
+  margin-bottom: 10px;
+  color: #555;
+}
